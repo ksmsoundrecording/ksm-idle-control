@@ -1,0 +1,12 @@
+# build output
+out/
+obj/
+assets/
+
+# brand files are NOT part of the repository (see brand/README.md)
+brand/*.png
+
+# editors / OS
+.vs/
+*.user
+Thumbs.db
